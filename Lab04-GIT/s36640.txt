@@ -1,1 +1,2 @@
 Name: {Sebastian Słupek}
+University: PJATK
